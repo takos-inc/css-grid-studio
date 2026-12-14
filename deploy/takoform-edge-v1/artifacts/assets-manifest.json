@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "path": "assets/index-BSkyAY50.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/css-grid-studio/0f87cb4a7c3130cbc2a991334bdc1e70283b29b9/deploy/takoform-edge-v1/artifacts/assets/assets/index-BSkyAY50.css",
+      "sha256": "48a53842102ab73166213fbb82e9db422fa21e1e6bf06c892aabbc7d77e52c1e",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "assets/index-CrVb5XHF.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/css-grid-studio/0f87cb4a7c3130cbc2a991334bdc1e70283b29b9/deploy/takoform-edge-v1/artifacts/assets/assets/index-CrVb5XHF.js",
+      "sha256": "aaf9a2079a2fec565577003b074b5bb82d3f70b75855ec1732e17626f9c47961",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/css-grid-studio/0f87cb4a7c3130cbc2a991334bdc1e70283b29b9/deploy/takoform-edge-v1/artifacts/assets/favicon.svg",
+      "sha256": "1926d76613d3129e182285e6a98bf4ca3a8eaecacadc2406c081c729c75d85ae",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/css-grid-studio/0f87cb4a7c3130cbc2a991334bdc1e70283b29b9/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "080303e188da278d3bcf3310f93a016de7b4dc4918badac101caf019a2da2146",
+      "mediaType": "text/html"
+    }
+  ]
+}
