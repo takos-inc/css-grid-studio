@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "css-grid-studio",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "design",
+  "tags": [
+    "design",
+    "css",
+    "grid",
+    "layout",
+    "tailwind",
+    "web"
+  ],
+  "suggestedName": "css-grid-studio",
+  "name": {
+    "ja": "CSS Grid Studio",
+    "en": "CSS Grid Studio"
+  },
+  "description": {
+    "ja": "ドラッグ操作で直感的に CSS Grid レイアウトを設計し、CSS・Tailwind CSS・HTML コードを即時生成できるオープンソースのビジュアルグリッドエディタです。",
+    "en": "An open-source visual CSS Grid layout generator based on sdras/cssgridgenerator with click-and-drag region drawing, editable track sizing, presets, and instant CSS Grid & Tailwind CSS export."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "deploy/takoform-edge-v1/icon.svg"
+}
